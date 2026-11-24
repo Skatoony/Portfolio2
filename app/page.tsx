@@ -64,8 +64,8 @@ export default function Home() {
           <p>
             <span className="font-semibold text-red-100">Warning:</span> some people are
             impersonating me on Discord. My real Discord is only{" "}
-            <span className="font-semibold text-red-100">HPQ</span> with the tag{" "}
-            <span className="font-semibold text-red-100">@hpqnone</span>. Do not respond to or
+            <span className="font-semibold text-red-100">Skatoony</span> with the tag{" "}
+            <span className="font-semibold text-red-100">@skatoony</span>. Do not respond to or
             send money to anyone else claiming to be me.
           </p>
         </div>
