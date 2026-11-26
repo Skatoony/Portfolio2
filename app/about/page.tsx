@@ -4,6 +4,7 @@ import { ArrowLeft, Mail, MessageCircle, Sparkles } from "lucide-react"
 import NetworkBackground from "@/components/network-background"
 import AmbientGlow from "@/components/ambient-glow"
 import SiteHeader from "@/components/site-header"
+import { siteConfig } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "About",
@@ -124,7 +125,7 @@ export default function AboutPage() {
               raulanuta28@gmail.com
             </a>
             <a
-              href="https://discordapp.com/users/1259926949950918809"
+              href={siteConfig.discord}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/10"

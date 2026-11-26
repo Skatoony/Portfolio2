@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { useEffect, useState } from "react"
+import { siteConfig } from "@/lib/site"
 
 interface SiteHeaderProps {
   /** When true the "Work" link points back to the home grid. */
@@ -56,7 +57,7 @@ export default function SiteHeader({ workHref = "/#work" }: SiteHeaderProps) {
             About
           </Link>
           <a
-            href="https://discord.com/users/1259926949950918809"
+            href={siteConfig.discord}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-black transition-colors hover:bg-violet-100"

@@ -184,7 +184,7 @@ export default function Home() {
               Email
             </a>
             <a
-              href="https://discordapp.com/users/1259926949950918809"
+              href={siteConfig.discord}
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-white"

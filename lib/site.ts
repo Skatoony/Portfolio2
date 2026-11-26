@@ -9,6 +9,8 @@ export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://raul-anuta.vercel.app"
 ).replace(/\/$/, "")
 
+const discordProfileUrl = "https://discord.com/users/323172394065854465"
+
 export const siteConfig = {
   name: "Raul Anuta",
   title: "Raul Anuta | Unreal Engine Developer",
@@ -18,12 +20,10 @@ export const siteConfig = {
   // Default social-share image (1920×1080 screenshot that ships in /public).
   ogImage: "/CradleOfSins1.jpg",
   email: "raulanuta28@gmail.com",
-  discord: "https://discord.com/users/1259926949950918809",
+  discord: discordProfileUrl,
   // Public profiles strengthen "Raul Anuta" entity recognition in Google.
   // Add your YouTube channel, LinkedIn, GitHub, Steam dev page, X/Twitter, etc.
-  profiles: [
-    "https://discord.com/users/1259926949950918809",
-  ],
+  profiles: [discordProfileUrl],
   keywords: [
     "Raul Anuta",
     "Raul Anuta game developer",
